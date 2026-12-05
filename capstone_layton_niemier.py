@@ -1,7 +1,7 @@
 """
 ISM2411 Capstone — Small-Business Loan Portfolio Analysis
 Author: Layton Niemier
-Date:   [Submission Date]
+Date:   December 5, 2026
 
 Business Questions:
   1. How do higher rates differ by credit score?
