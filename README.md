@@ -1,4 +1,5 @@
 # ISM2411 Capstone — Small-Business Loan Portfolio Analysis
+[![Watch the video](charts/q2_rates_defaults_margin.png)](VIDEO_LINK_GOES_HERE)
 
 - **Packages:** Python 3, pandas, numpy, matplotlib, seaborn (`pip install pandas numpy matplotlib seaborn`)
 - **Run:** from the repo root, `python capstone_layton_niemier.py`. It reads `data/capstone_finance.csv`, saves charts to `charts/` and writes `data/clean_data.csv`.
